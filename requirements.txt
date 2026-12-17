@@ -1,0 +1,4 @@
+Flask==3.0.2
+google-cloud-dialogflow==2.50.0
+python-dotenv==1.0.1
+requests
